@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ironchat-public-v2';
+const CACHE_NAME = 'ironchat-public-v3';
 const ASSETS = [
   './',
   './index.html',
